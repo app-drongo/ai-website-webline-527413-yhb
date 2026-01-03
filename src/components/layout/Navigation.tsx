@@ -8,9 +8,8 @@ import { useState } from 'react';
 import { useSmartNavigation } from '@/hooks/useSmartNavigation';
 
 const DEFAULT_NAVIGATION = {
-  logoUrl:
-    'https://pub-60de11c8c43b49ea9bd786eb6273aa91.r2.dev/56c4168d226657f27e101c0d2bb759ff.png',
-  logoAlt: 'Webline Logo',
+  logoUrl: 'https://via.placeholder.com/120x48/000000/FFFFFF?text=LOGO',
+  logoAlt: 'Company Logo',
   homeHref: '#hero',
   homeText: 'Home',
   ctaText: 'Get Started',

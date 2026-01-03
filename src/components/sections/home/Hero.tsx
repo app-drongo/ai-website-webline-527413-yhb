@@ -3,7 +3,6 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { ArrowRight, Code, Zap, Shield } from 'lucide-react';
-import Image from 'next/image';
 import { useSmartNavigation } from '@/hooks/useSmartNavigation';
 
 const DEFAULT_HERO = {
@@ -52,17 +51,6 @@ export default function Hero(props: HeroProps) {
   return (
     <section id="hero" className="bg-background text-foreground py-20 lg:py-32">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header with Logo */}
-        <div className="flex justify-center mb-16">
-          <Image
-            src="https://pub-60de11c8c43b49ea9bd786eb6273aa91.r2.dev/56c4168d226657f27e101c0d2bb759ff.png"
-            alt="Webline Logo"
-            width={180}
-            height={60}
-            className="h-12 md:h-16 lg:h-20 w-auto object-contain"
-          />
-        </div>
-
         {/* Main Hero Content */}
         <div className="max-w-4xl mx-auto text-center mb-16">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 bg-gradient-to-r from-foreground to-muted-foreground bg-clip-text text-transparent">
